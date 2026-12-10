@@ -56,6 +56,35 @@ Components:
     (on-site), the drone would start to accelerate and crash. Troubleshooting is under progress.
   - Result: Drone crashed several times, but successfully completed one of its two objectives
   - Iteration cycle: 4 days
- 
 
+
+## Media
+
+
+## Credit
+The flight controller code for Conquer is based on [dRehmFlight VTOL Flight Controller](https://github.com/nickrehm/dRehmFlight) by Nicholas Rehm (Beta 1.3), which is licensed under GPL-3.0. dRehmFlight provided the core stabilization, including the IMU reading, attitude estimation, and base PID control loops.
+
+I made major changes and additions to the original code for this project, including:
+  - Communication with the Raspberry Pi over serial to receive commands and send status back
+  - An abort command from the Raspberry Pi that cuts the motors
+  - Compass heading and yaw hold using the QMC5883P, with tilt compensation and compass failure detection
+  - Compass calibration values for offset and scale
+  - Position hold using the MTF01P optical-flow sensor, with filtering and an integral term
+  - Autonomous hover to a set height, forward flight, and landing, with height and distance ramps
+  - Automatic landed detection and reset after landing
+  - Live tuning of hover, landing, and distance values from the Mac app
+  - Landing leg deploy and retraction control with a NEMA 17 stepper, saving the leg position to memory
+  - Servo control for the claw mechanism
+  - Support for an IMU mounted upside down (accidental)
+
+
+This modified code is released under the same GPL-3.0 license.
+
+
+## FAA Compliance
+Conquer weighs about 2 to 3.5 kg, which is over the FAA's 0.55 lb (250 g) limit, so the drone must be registered. To stay compliant with FAA rules:
+  - Completed The Recreational UAS Safety Test (TRUST)
+  - The drone is registered with the FAA, and its registration number is labeled on the drone
+  - Flying in unrestricted areas outside of controlled airspace
+  - Applied for authorization to fly in controlled airspace
   
