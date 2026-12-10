@@ -74,6 +74,12 @@ Components:
       <br />Power board schematic
     </td>
   </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="3D/Conquer_Assembled.png" alt="Conquer assembled 3D design" width="280" />
+      <br />Assembled 3D design
+    </td>
+  </tr>
 </table>
 
 
