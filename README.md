@@ -41,6 +41,21 @@ Components:
   - Iteration cycle: 8 days
 
 - Forth Test Flight (Dec 2, 2026) @Horn Pond, Woburn, Massachusetts
-  - 
+  - Fixes & Additions: Replaced props, and changed 3D PETG for nylon F450 drone frame, which has better durability during crashes. This
+    shift is temporary to allow a faster testing iteration without risking breakage. Removed retractable landing legs and claw mechanism for     the time being; fixed code logic issue.
+  - The Test: Much more stabilized yaw, and improved positional hold. PID tuned on-site. Proved stability capabilities.
+  - Issues: The first couple of flights crashed due to using over-throttle or under-throttle (user error) and PID not fully tuned. 
+  - Result: Drone crashed several times with a total of 5 snapped props. Main frame had little damage. Proved stability capabilities.
+  - Iteration cycle: 4 days
+ 
+- Fifth Test Flight (Dec 6, 2026) @Braintree, Massachusetts
+  - Fixes & Additions: Replaced props, added autonomous hover to a specified height while maintaining positional hold and yaw hold. Also
+    added autonomous forward flight.
+  - The Test: Drone successfully hovered at the specified height. Proved autonomous hovering capability.
+  - Issues: Although the drone would successfully hold it's altitude at it's specified height, yaw would not hold still. As yaw is fixed
+    (on-site), the drone would start to accelerate and crash. Troubleshooting is under progress.
+  - Result: Drone crashed several times, but successfully completed one of its two objectives
+  - Iteration cycle: 4 days
+ 
 
   
