@@ -59,6 +59,7 @@ Components:
 
 
 ## Media
+<img width="2997" height="2192" alt="IMG_2131" src="https://github.com/user-attachments/assets/c46fb576-6c2a-4002-9c06-134085caec0f" />
 
 
 ## Credit
