@@ -21,6 +21,17 @@ Components:
 
 
 ## Progress so far
-- Achieved first flight (Nov 19, 2026) - Drone was unstable through positional drift and gyroscopic yaw drift, and crashed.
+- First Indoor Test (Nov 18, 2026)
+      - This is the first fully assembled indoor test (drone remained grounded throughout)
+      - Issue: Strong side-to-side oscillation caused by a negative sign on yaw PID; 1 propeller snapped, 3 resulted in cracks
+
+- Second Test Flight (Nov 19, 2026) @Horn Pond, Massachusetts
+      - Fixes & Additions: Replaced propellers, fixed yaw signs
+      - The Test: First ever liftoff, proven flight capabilities
+      - Issues: Unstable flight caused my positional drift and gyroscopic yaw drift (note: yaw was using the MPU6050 at this time, which had         no compass)
+      - Result: Drone crash (broken main frame, secondary frame, landing legs, arms)
+      - Iteration cycle: 1 day
+
+- Third Test Flight (Nov 27, 2026) @Bare Cove Park, Hingham, Massachusetts
 
   
