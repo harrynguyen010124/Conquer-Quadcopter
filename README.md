@@ -59,7 +59,22 @@ Components:
 
 
 ## Media
-<img width="2997" height="2192" alt="IMG_2131" src="https://github.com/user-attachments/assets/c46fb576-6c2a-4002-9c06-134085caec0f" />
+<table>
+  <tr>
+    <td align="center" width="33%">
+      <img src="https://github.com/user-attachments/assets/c46fb576-6c2a-4002-9c06-134085caec0f" alt="Conquer drone" width="280" />
+      <br />Conquer drone
+    </td>
+    <td align="center" width="33%">
+      <img src="PCB/Conquer_Main_Board_Schematic.svg" alt="Conquer main board schematic" width="280" />
+      <br />Main board schematic
+    </td>
+    <td align="center" width="33%">
+      <img src="PCB/Conquer_PDB_Schematic.svg" alt="Conquer power board schematic" width="280" />
+      <br />Power board schematic
+    </td>
+  </tr>
+</table>
 
 
 ## Credit
