@@ -29,7 +29,7 @@ Components:
 - Second Test Flight (Nov 19, 2026) @Horn Pond, Woburn, Massachusetts
   - Fixes & Additions: Replaced propellers, fixed yaw signs
   - The Test: First ever liftoff, proven flight capabilities
-  - Issues: Unstable flight caused my positional drift and gyroscopic yaw drift (note: yaw was using the MPU6050 at this time, which had         no compass)
+  - Issues: Unstable flight caused by positional drift and gyroscopic yaw drift (note: yaw was using the MPU6050 at this time, which had         no compass)
   - Result: Drone crash (broken main frame, secondary frame, landing legs, landing gear, arms, props, claw mechanism)
   - Iteration cycle: 1 day
 
@@ -40,7 +40,7 @@ Components:
   - Result: Drone crashed and broke main frame, landing legs, landing gear, arms, props
   - Iteration cycle: 8 days
 
-- Forth Test Flight (Dec 2, 2026) @Horn Pond, Woburn, Massachusetts
+- Fourth Test Flight (Dec 2, 2026) @Horn Pond, Woburn, Massachusetts
   - Fixes & Additions: Replaced props, and changed 3D PETG for nylon F450 drone frame, which has better durability during crashes. This
     shift is temporary to allow a faster testing iteration without risking breakage. Removed retractable landing legs and claw mechanism for     the time being; fixed code logic issue.
   - The Test: Much more stabilized yaw, and improved positional hold. PID tuned on-site. Proved stability capabilities.
@@ -52,7 +52,7 @@ Components:
   - Fixes & Additions: Replaced props, added autonomous hover to a specified height while maintaining positional hold and yaw hold. Also
     added autonomous forward flight.
   - The Test: Drone successfully hovered at the specified height. Proved autonomous hovering capability.
-  - Issues: Although the drone would successfully hold it's altitude at it's specified height, yaw would not hold still. As yaw is fixed
+  - Issues: Although the drone would successfully hold its altitude at its specified height, yaw would not hold still. As yaw is fixed
     (on-site), the drone would start to accelerate and crash. Troubleshooting is under progress.
   - Result: Drone crashed several times, but successfully completed one of its two objectives
   - Iteration cycle: 4 days
