@@ -59,7 +59,7 @@ Components:
 
 
 ## Media
-- [Test flight videos (YouTube)](https://youtu.be/GZxZz48DnBA)
+- [Test flight video (YouTube)](https://youtu.be/GZxZz48DnBA)
 
 <table>
   <tr>
