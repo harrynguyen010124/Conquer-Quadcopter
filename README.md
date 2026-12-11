@@ -59,6 +59,8 @@ Components:
 
 
 ## Media
+- [Test flight videos (YouTube)](https://youtu.be/GZxZz48DnBA)
+
 <table>
   <tr>
     <td align="center" width="33%">
